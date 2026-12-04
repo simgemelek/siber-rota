@@ -4,7 +4,7 @@ Siber güvenlik, yazılım ve yapay zeka eğitimlerini planlayıp takip etmeye y
 
 ![Siber Rota ekran görüntüsü](docs/ekran-goruntusu.png)
 
-**Canlı demo:** _(yayına aldıktan sonra bağlantıyı buraya ekleyin)_
+**Canlı demo:** **Canlı demo:** https://siber-rota.netlify.app
 
 ## Özellikler
 - Eğitim ekleme (ad, kaynak, kategori, süre) ve form doğrulama
